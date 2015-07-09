@@ -1,2 +1,1 @@
-All members should read the rules
-[https://github.com/deadlyvipers](https://github.com/deadlyvipers)
+'All members should read the rules' in the "[README.md](https://github.com/deadlyvipers)" file in your "dojo_rules" repository
